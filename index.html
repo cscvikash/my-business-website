@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="hi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="हमारी सेवाओं और बिजनेस की जानकारी। संपर्क करें और सहायता प्राप्त करें।">
+  <title>My Business | आपकी भरोसेमंद सेवा</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="index.html"><span class="brand-mark">MB</span><span>MY BUSINESS<small>आपकी भरोसेमंद सेवा</small></span></a>
+    <button class="menu-toggle" aria-label="मेन्यू खोलें" aria-expanded="false">☰</button>
+    <nav class="nav" aria-label="मुख्य मेन्यू">
+      <a href="#home">होम</a><a href="#about">हमारे बारे में</a><a href="#services">सेवाएँ</a><a href="#contact">संपर्क</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="hero-content">
+        <span class="eyebrow">WELCOME TO MY BUSINESS</span>
+        <h1>आपकी जरूरत, <em>हमारी प्राथमिकता</em></h1>
+        <p>गुणवत्ता, भरोसा और बेहतर सेवा — हमारा उद्देश्य आपको सरल और सुविधाजनक अनुभव देना है।</p>
+        <div class="hero-actions"><a class="btn primary" href="#services">हमारी सेवाएँ देखें</a><a class="btn secondary" href="#contact">संपर्क करें</a></div>
+      </div>
+      <div class="hero-art" aria-hidden="true"><div class="art-card"><span>आपका भरोसा</span><strong>हमारी पहचान</strong><div class="art-line"></div><small>Service · Support · Quality</small></div><div class="art-orb"></div></div>
+    </section>
+
+    <section class="section" id="about">
+      <div class="section-heading"><span class="eyebrow">ABOUT US</span><h2>हमारे बारे में</h2><p>हम अपने ग्राहकों को आसान, पारदर्शी और भरोसेमंद सेवा देने के लिए प्रतिबद्ध हैं।</p></div>
+      <div class="about-grid"><div class="about-symbol">✦</div><div><h3>सेवा में सरलता और गुणवत्ता</h3><p>यहाँ अपने बिजनेस का परिचय, अनुभव, काम करने का तरीका और ग्राहकों के लिए आपकी खासियत लिखें। अपनी वास्तविक जानकारी जोड़ने के बाद यह पेज आपकी कंपनी की पहचान बनेगा।</p><ul class="check-list"><li>ग्राहक-केंद्रित सेवा</li><li>स्पष्ट जानकारी और सहायता</li><li>समय पर जवाब देने का प्रयास</li></ul></div></div>
+    </section>
+
+    <section class="section soft" id="services">
+      <div class="section-heading"><span class="eyebrow">WHAT WE OFFER</span><h2>हमारी सेवाएँ</h2><p>नीचे दिए गए उदाहरणों को अपनी वास्तविक सेवाओं के अनुसार बदलें।</p></div>
+      <div class="service-grid">
+        <article class="service-card"><div class="service-icon">▣</div><h3>सेवा 01</h3><p>यहाँ अपनी पहली सेवा का संक्षिप्त और स्पष्ट विवरण लिखें।</p></article>
+        <article class="service-card"><div class="service-icon">✧</div><h3>सेवा 02</h3><p>यहाँ दूसरी सेवा, उसकी उपयोगिता और उपलब्धता बताएं।</p></article>
+        <article class="service-card"><div class="service-icon">◈</div><h3>सेवा 03</h3><p>यहाँ तीसरी सेवा और ग्राहकों को मिलने वाले लाभ बताएं।</p></article>
+      </div>
+    </section>
+
+    <section class="contact-section" id="contact">
+      <div><span class="eyebrow">GET IN TOUCH</span><h2>हमसे संपर्क करें</h2><p>किसी जानकारी या सेवा के लिए हमसे संपर्क करें।</p><div class="contact-details"><p><b>फोन:</b> अपना मोबाइल नंबर जोड़ें</p><p><b>ईमेल:</b> अपना ईमेल पता जोड़ें</p><p><b>पता:</b> अपना पूरा बिजनेस पता जोड़ें</p></div></div>
+      <form class="contact-form" id="contactForm">
+        <label>आपका नाम<input name="name" required placeholder="नाम लिखें"></label>
+        <label>मोबाइल नंबर<input name="phone" inputmode="tel" required pattern="[0-9+() -]{8,18}" placeholder="मोबाइल नंबर"></label>
+        <label>आपका संदेश<textarea name="message" rows="4" required placeholder="अपना संदेश लिखें"></textarea></label>
+        <button class="btn primary" type="submit">WhatsApp पर संदेश भेजें</button>
+        <p class="form-note" id="formNote">WhatsApp नंबर जोड़ने के बाद यह फॉर्म काम करेगा।</p>
+      </form>
+    </section>
+  </main>
+
+  <footer class="footer"><a class="brand footer-brand" href="#home"><span class="brand-mark">MB</span><span>MY BUSINESS<small>आपकी भरोसेमंद सेवा</small></span></a><p>© <span id="year"></span> My Business. सर्वाधिकार सुरक्षित।</p></footer>
+  <script src="js/script.js"></script>
+</body>
+</html>
